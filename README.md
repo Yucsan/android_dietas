@@ -47,11 +47,7 @@ Este proyecto Android ha sido desarrollado con un stack moderno, centrado en la 
 -- Incluye uso de room-runtime, room-ktx y el compilador vía ksp.
 
 -- 🧪 Testing
--- JUnit – Pruebas unitarias.
-
--- Espresso – Pruebas de UI automatizadas.
-
--- Compose Test – Herramientas específicas para probar interfaces declarativas.
+-- Incluye las dependencias de JUnit, Espresso y Compose Test. Por ahora solo contiene los tests de plantilla.
 
 -- ⚙️ Otras configuraciones
 -- Kotlin Symbol Processing (KSP) – Para generar código a partir de anotaciones (como las de Room).
